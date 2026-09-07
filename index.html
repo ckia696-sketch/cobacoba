@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Navigasi dan Hyperlink</title>
+    <style>
+        /* Gaya sederhana untuk Menu Navigasi */
+        nav {
+            background-color: #333;
+            padding: 15px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. CONTOH NAVIGASI (Sistem Menu Utama) -->
+    <nav>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#produk">Produk Kami</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#kontak">Hubungi Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Konten Halaman -->
+    <main>
+        <section id="home">
+            <h2>Selamat Datang di Toko Kami</h2>
+            
+            <!-- 2. CONTOH HYPERLINK BIASA (Di dalam Paragraf) -->
+            <p>Kami menyediakan berbagai macam pakaian berkualitas tinggi. Jika Anda ingin melihat katalog terbaru kami, silakan <a href="https://example.com" target="_blank">buka katalog digital di sini</a>.</p>
+            
+            <!-- 3. CONTOH HYPERLINK GAMBAR -->
+            <p>Klik logo di bawah ini untuk mengunjungi halaman media sosial resmi kami:</p>
+            <a href="https://instagram.com" target="_blank">
+                <img src="https://placeholder.com" alt="Logo Instagram">
+            </a>
+        </section>
+    </main>
+
+</body>
+</html>
